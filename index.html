@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aventura Byte: Exploradores Digitales | Guía Docente</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        mono: ['"Roboto Mono"', 'monospace'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        // Paleta de colores de alto contraste
+                        'electric-blue': '#00BFFF',
+                        'dark-slate': '#1e293b',
+                        'light-gray': '#f1f5f9',
+                        'accent-orange': '#fb923c', // Amber 400
+                    },
+                    boxShadow: {
+                        '3d-glow': '0 10px 30px rgba(0, 191, 255, 0.4)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0f172a; /* Slate 900 oscuro */
+            color: #f1f5f9;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Roboto Mono', monospace;
+            color: #e2e8f0; /* Slate 200 */
+        }
+        .text-electric {
+            color: #00BFFF;
+        }
+        .bg-pattern-abstract {
+            background-image: radial-gradient(rgba(241, 245, 249, 0.05) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        .section-header {
+            border-bottom: 3px solid #00BFFF;
+            padding-bottom: 0.5rem;
+            margin-bottom: 2rem;
+        }
+        .card-abstract {
+            background-color: #1e293b; /* Dark Slate */
+            border: 1px solid rgba(0, 191, 255, 0.3);
+            transition: all 0.3s ease;
+        }
+        .card-abstract:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 15px rgba(0, 191, 255, 0.6);
+        }
+        .cta-button {
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+        .cta-button:hover {
+            background-color: #0088cc;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="bg-pattern-abstract font-sans">
+
+    <!-- Navbar Flotante -->
+    <nav class="fixed w-full z-50 bg-slate-900/90 backdrop-blur-md border-b border-electric-blue/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <i class="fa-solid fa-microchip text-2xl text-electric-blue"></i>
+                <h1 class="text-xl font-bold font-mono tracking-widest text-white">AVENTURA BYTE</h1>
+            </div>
+            <div class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="#conoce" class="text-slate-300 hover:text-electric-blue transition duration-150">CONOCE</a>
+                <a href="#estructura" class="text-slate-300 hover:text-electric-blue transition duration-150">ESTRUCTURA</a>
+                <a href="#metodologia" class="text-slate-300 hover:text-electric-blue transition duration-150">PILARE S</a>
+                <a href="#recursos" class="text-slate-300 hover:text-electric-blue transition duration-150">RECURSOS</a>
+                <a href="#evaluacion" class="text-slate-300 hover:text-electric-blue transition duration-150">EVALUACIÓN</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección HERO -->
+    <section class="pt-28 pb-20 md:pt-40 md:pb-32 text-center relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <span class="inline-block px-4 py-1 text-xs font-semibold rounded-full uppercase tracking-widest mb-6 border border-electric-blue text-electric-blue bg-electric-blue/10">
+                RECURSO DIGITAL PARA DOCENTES
+            </span>
+            <h2 class="text-5xl md:text-7xl font-extrabold font-mono tracking-tighter text-white mb-6 leading-tight">
+                Aventura Byte: <br>
+                <span class="text-electric">Exploradores Digitales</span>
+            </h2>
+            <p class="text-xl text-slate-400 max-w-3xl mx-auto mb-10">
+                Unidad didáctica interactiva diseñada para la adquisición de competencias digitales en 3er Grado, con un enfoque activo y lúdico.
+            </p>
+            <!-- Botón de la sección HERO eliminado por petición del usuario -->
+        </div>
+    </section>
+
+    <!-- Sección 1: Lo que debes conocer (Enfoque Pedagógico) -->
+    <section id="conoce" class="py-16 md:py-24 bg-dark-slate/50 border-t border-b border-electric-blue/30">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold section-header text-white">El Enfoque Pedagógico</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="md:col-span-2">
+                    <h3 class="text-2xl font-bold text-electric mb-4 font-mono">Modelo: "Learning by Doing"</h3>
+                    <p class="text-slate-300 mb-6 text-lg leading-relaxed">
+                        Este recurso se aleja de la enseñanza teórica tradicional para centrarse en el **"aprender haciendo"**. La unidad es una solución integral y práctica para integrar competencias tecnológicas esenciales en el aula.
+                    </p>
+                    <p class="text-slate-400 mb-6">
+                        Diseñada para **docentes de tercer grado**, facilita la adquisición de competencias digitales básicas mediante el uso de herramientas de hardware y software, actuando como una mini-guía metodológica y un banco de recursos.
+                    </p>
+                </div>
+
+                <div class="md:col-span-1 space-y-4 pt-6 md:pt-0 border-t md:border-t-0 md:border-l border-slate-700/50 md:pl-6">
+                    <div class="flex items-center space-x-3">
+                        <i class="fa-solid fa-bullseye text-accent-orange text-xl"></i>
+                        <strong class="text-white font-mono">Objetivo Principal:</strong>
+                    </div>
+                    <p class="text-sm text-slate-400">Identificar componentes físicos y lógicos del computador, manejando herramientas y comandos esenciales.</p>
+
+                    <div class="flex items-center space-x-3 pt-4">
+                        <i class="fa-solid fa-users-gear text-accent-orange text-xl"></i>
+                        <strong class="text-white font-mono">Valor Agregado:</strong>
+                    </div>
+                    <p class="text-sm text-slate-400">Guía metodológica y banco de recursos listos para usar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 2: Estructura del Sitio Web (Navegación) -->
+    <section id="estructura" class="py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold section-header text-center text-white mb-16">Estructura del Recurso Digital</h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <!-- Tarjeta 1: Explorar -->
+                <div class="card-abstract p-6 rounded-xl shadow-lg hover:shadow-3d-glow transition duration-300 border-t-4 border-electric-blue">
+                    <div class="text-4xl text-electric-blue mb-4"><i class="fa-solid fa-map-location-dot"></i></div>
+                    <h3 class="text-xl font-semibold mb-2 text-white font-mono">1. EXPLORAR</h3>
+                    <p class="text-slate-400 text-sm">Contenido temático y la **Planificación Docente**. Acceso a secuencias didácticas completas sobre Windows, Word y Canva.</p>
+                </div>
+
+                <!-- Tarjeta 2: Interactivas -->
+                <div class="card-abstract p-6 rounded-xl shadow-lg hover:shadow-3d-glow transition duration-300 border-t-4 border-accent-orange">
+                    <div class="text-4xl text-accent-orange mb-4"><i class="fa-solid fa-headset"></i></div>
+                    <h3 class="text-xl font-semibold mb-2 text-white font-mono">2. INTERACTIVAS</h3>
+                    <p class="text-slate-400 text-sm">Núcleo lúdico. Enlaces directos a actividades gamificadas (**Blooket/Wordwall**) y experiencias de **Realidad Aumentada** (Hardware).</p>
+                </div>
+
+                <!-- Tarjeta 3: Evaluaciones -->
+                <div class="card-abstract p-6 rounded-xl shadow-lg hover:shadow-3d-glow transition duration-300 border-t-4 border-green-500">
+                    <div class="text-4xl text-green-500 mb-4"><i class="fa-solid fa-file-signature"></i></div>
+                    <h3 class="text-xl font-semibold mb-2 text-white font-mono">3. EVALUACIONES</h3>
+                    <p class="text-slate-400 text-sm">Banco de instrumentos listos para aplicar: **Diagnósticas**, **Formativas** y **Sumativas** (incluye listas de cotejo y rúbricas detalladas).</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 3: Metodología y Pilares -->
+    <section id="metodologia" class="py-16 md:py-24 bg-dark-slate/50 border-t border-b border-electric-blue/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold section-header text-white mb-12">Los 3 Pilares Metodológicos</h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                
+                <!-- Pilar 1: Inmersión -->
+                <div class="group p-6 rounded-xl card-abstract shadow-xl border-l-4 border-blue-400 hover:border-electric-blue">
+                    <div class="text-3xl text-blue-400 mb-3 group-hover:text-electric-blue transition-colors"><i class="fa-solid fa-cube"></i></div>
+                    <h3 class="text-xl font-semibold text-white mb-2 font-mono">INMERSIÓN (RA)</h3>
+                    <p class="text-slate-400 text-sm">Uso de Realidad Aumentada para la exploración tridimensional del Hardware, facilitando una comprensión tangible.</p>
+                </div>
+
+                <!-- Pilar 2: Gamificación -->
+                <div class="group p-6 rounded-xl card-abstract shadow-xl border-l-4 border-purple-400 hover:border-purple-300">
+                    <div class="text-3xl text-purple-400 mb-3 group-hover:text-purple-300 transition-colors"><i class="fa-solid fa-gamepad"></i></div>
+                    <h3 class="text-xl font-semibold text-white mb-2 font-mono">GAMIFICACIÓN</h3>
+                    <p class="text-slate-400 text-sm">Refuerzo lúdico y competitivo del contenido, clave para asimilar atajos de teclado y organización de archivos.</p>
+                </div>
+
+                <!-- Pilar 3: Productividad -->
+                <div class="group p-6 rounded-xl card-abstract shadow-xl border-l-4 border-green-400 hover:border-green-300">
+                    <div class="text-3xl text-green-400 mb-3 group-hover:text-green-300 transition-colors"><i class="fa-solid fa-terminal"></i></div>
+                    <h3 class="text-xl font-semibold text-white mb-2 font-mono">PRODUCTIVIDAD</h3>
+                    <p class="text-slate-400 text-sm">Transición de consumidor a creador digital, utilizando el Entorno de **Canva** para proyectos creativos y prácticos.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 4: Planificación y Descargables -->
+    <section id="recursos" class="py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold section-header text-white mb-12">Planificación y Recursos de Apoyo</h2>
+
+            <div class="grid md:grid-cols-2 gap-10">
+                <!-- Columna 1: Secuencias Didácticas -->
+                <div class="p-8 rounded-xl card-abstract border-t-4 border-electric-blue">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <i class="fa-solid fa-file-code text-4xl text-electric-blue"></i>
+                        <h3 class="text-2xl font-semibold text-white font-mono">SECUENCIAS DIDÁCTICAS</h3>
+                    </div>
+                    <p class="text-slate-400 mb-4">
+                        En la sección **Explorar**, acceda a secuencias quincenales listas que garantizan la alineación curricular.
+                    </p>
+                    <ul class="space-y-3 text-slate-300 ml-4 list-disc marker:text-electric-blue">
+                        <li><strong class="text-white">Objetivos:</strong> Verbo en Infinitivo (acción) + Objeto de estudio (qué) + Condición/Finalidad (para qué).</li>
+                        <li><strong class="text-white">Indicadores de Logro:</strong> Verbo en Presente (acción) + Contenido específico (qué) + Condición/Criterio (cómo/con qué).</li>
+                        <li><strong class="text-white">Flujo de Clase:</strong> Actividades de Inicio (Lluvia de Ideas), Desarrollo y Cierre (Repaso).</li>
+                    </ul>
+                </div>
+
+                <!-- Columna 2: Recursos Descargables -->
+                <div class="p-8 rounded-xl card-abstract border-t-4 border-accent-orange">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <i class="fa-solid fa-microchip text-4xl text-accent-orange"></i>
+                        <h3 class="text-2xl font-semibold text-white font-mono">MATERIAL DESCARGABLE</h3>
+                    </div>
+                    <p class="text-slate-400 mb-4">
+                        La sección **Descargables** provee material en formato PDF de alto contraste y listo para imprimir.
+                    </p>
+                    <ul class="space-y-3 text-slate-300 ml-4 list-disc marker:text-accent-orange">
+                        <li><strong class="text-white">Conceptuales:</strong> Fichas de Hardware y Software.</li>
+                        <li><strong class="text-white">Comandos:</strong> Guía rápida de atajos de Word (Ctrl+B, Ctrl+I, etc.).</li>
+                        <li><strong class="text-white">Visuales:</strong> Manual del entorno Canva.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 5: Sistema de Evaluación -->
+    <section id="evaluacion" class="py-16 md:py-24 bg-dark-slate/50 border-t border-b border-electric-blue/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold section-header text-white mb-12">Sistema de Evaluación Integral</h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <!-- Diagnóstica -->
+                <div class="bg-dark-slate p-6 rounded-xl shadow-xl border-b-4 border-indigo-400">
+                    <div class="text-2xl font-bold text-indigo-400 mb-3 font-mono">DIAGNÓSTICA</div>
+                    <p class="text-slate-400 mb-4 text-sm">Evalúa el conocimiento previo (ej. ¿Qué es un archivo?).</p>
+                    <strong class="font-semibold text-xs text-white">Instrumento:</strong> <span class="text-indigo-400">Lista de Cotejo</span> (Preguntas orales).
+                </div>
+
+                <!-- Formativa -->
+                <div class="bg-dark-slate p-6 rounded-xl shadow-xl border-b-4 border-fuchsia-400">
+                    <div class="text-2xl font-bold text-fuchsia-400 mb-3 font-mono">FORMATIVA</div>
+                    <p class="text-slate-400 mb-4 text-sm">Observa el desempeño durante la práctica (ej. Creación de carpetas).</p>
+                    <strong class="font-semibold text-xs text-white">Instrumento:</strong> <span class="text-fuchsia-400">Escala de Valoración / Rúbrica de Observación.</span>
+                </div>
+
+                <!-- Sumativa -->
+                <div class="bg-dark-slate p-6 rounded-xl shadow-xl border-b-4 border-cyan-400">
+                    <div class="text-2xl font-bold text-cyan-400 mb-3 font-mono">SUMATIVA</div>
+                    <p class="text-slate-400 mb-4 text-sm">Evalúa el producto final (ej. Organización de archivos, Diseño en Canva).</p>
+                    <strong class="font-semibold text-xs text-white">Instrumento:</strong> <span class="text-cyan-400">Rúbrica Detallada</span> (4 niveles de logro).
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección CTA Final -->
+    <section class="py-16 md:py-20 bg-slate-900 border-t border-electric-blue/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="text-3xl md:text-5xl font-extrabold text-white mb-6 font-mono tracking-wider">
+                ¡SU AVENTURA COMIENZA AQUÍ!
+            </h3>
+            <p class="text-xl text-slate-400 max-w-4xl mx-auto mb-8">
+                Haga clic para acceder al recurso interactivo completo y comenzar a transformar la educación digital de sus estudiantes.
+            </p>
+            <a href="https://juegostecnologia.my.canva.site/betzy-recurso-digital" target="_blank" class="inline-flex items-center px-10 py-4 border-2 border-electric-blue text-lg font-bold rounded-full shadow-3d-glow text-dark-slate bg-electric-blue hover:bg-white hover:text-electric-blue cta-button">
+                Acceder al Recurso de la Unidad
+                <i class="fa-solid fa-bolt ml-3"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 py-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-slate-500 text-sm">
+            <p>&copy; 2025 Aventura Byte: Exploradores Digitales. Recurso Digital para Docentes. </p>
+            <p class="mt-1">Autora: Betzaida Miranda (UDELAS Tecnología Educativa).</p>
+        </div>
+    </footer>
+
+</body>
+</html>
